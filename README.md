@@ -2,30 +2,31 @@
 
 ## Student
 
-- Name: Rahaf Abu Khalaf – ID: 1230809
+- Name: Rahaf Abu Khalaf
+- ID: 1230809
 
 ## Project Description
 
-MedAssist is a web application developed for the Web Services course.
+MedAssist is a web application that I developed for the Web Services course.
 
-The main idea of our project is to help doctors find medication information in one place and compare it with a patient's medical history, allergies, and current medications.
+The main idea of my project is to help doctors find medication information in one place and compare it with a patient's medical history, allergies, and current medications.
 
-We created 15 sample patient records and used four external REST API endpoints to retrieve real medication information.
+I created 15 fictional patient records and used four external REST API endpoints to retrieve real medication information.
 
 ## APIs Used
 
 1. **RxNorm API:** Searches for medications by name and returns the RxCUI.
 2. **DailyMed API:** Uses the RxCUI to find drug products and their SET IDs.
 3. **openFDA Drug Label API:** Uses the SET ID to retrieve warnings, interactions, and other drug information.
-4. **openFDA NDC API:** Uses the product NDC to retrieve the active ingredients and strength.
+4. **openFDA NDC API:** Uses the product NDC, when available, to retrieve active ingredients and strength.
 
 ## API Composition
 
-In our project, the output of one API is used as the input of the next API.
+In my project, the output of one API is used as the input of the next API.
 
 Drug Name → RxCUI → SET ID → NDC → Drug Information
 
-After collecting the drug information, our system compares it with the patient's records to display possible warnings.
+After collecting the drug information, the system compares it with the patient's records to display possible warnings.
 
 ## Main Features
 
@@ -55,21 +56,15 @@ After collecting the drug information, our system compares it with the patient's
 
 2. Install the required libraries:
 
-   ```bash
-   pip install fastapi uvicorn requests
-   ```
+   `pip install -r requirements.txt`
 
 3. Open the backend folder:
 
-   ```bash
-   cd backend
-   ```
+   `cd backend`
 
 4. Run the server:
 
-   ```bash
-   uvicorn main:app --reload
-   ```
+   `uvicorn main:app --reload`
 
 5. Open the following URL in your browser:
 
@@ -77,17 +72,25 @@ After collecting the drug information, our system compares it with the patient's
 
 ## Testing
 
-We tested all four external API endpoints using Postman.
+I tested all four external API endpoints using Postman.
 
-We also tested different cases in our application, including allergies, drug interactions, medical conditions, duplicate ingredients, and invalid drug names.
+I also tested five different cases in my application:
+
+- Medication allergy.
+- Drug interaction.
+- Medical condition conflict.
+- Duplicate active ingredient.
+- Invalid drug name.
 
 All five planned functional test cases passed.
 
 ## Limitations
 
-The patient records are fictional and were created for this project. Some APIs may return incomplete information, and our system only retrieves the first page of DailyMed results.
+The patient records are fictional and were created for this project. Some APIs may return incomplete information, and the system only retrieves the first page of DailyMed results.
 
-The project uses simple rules to display possible warnings. It is designed for educational purposes and should not be used to make real medical decisions.
+The system uses simple rules to display possible warnings. It does not perform a complete medical safety assessment.
+
+This project is designed for educational purposes and should not be used to make real medical decisions.
 
 ## References
 

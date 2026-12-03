@@ -1,0 +1,138 @@
+
+[
+    {
+        "id": "patient-001",
+        "name": "Ahmad Khalil",
+        "gender": "male",
+        "birthDate": "1962-04-12",
+        "conditions": ["History of myocardial infarction", "Hypertension", "High cholesterol"],
+        "allergies": ["Penicillin"],
+        "medications": ["Aspirin", "Clopidogrel", "Atorvastatin", "Metoprolol", "Ramipril"]
+    },
+    {
+        "id": "patient-002",
+        "name": "Omar Saleh",
+        "gender": "male",
+        "birthDate": "1970-08-20",
+        "conditions": ["Type 2 diabetes", "Chronic kidney disease", "Hypertension"],
+        "allergies": ["Sulfonamide antibiotics"],
+        "medications": ["Insulin glargine", "Amlodipine", "Losartan", "Atorvastatin"]
+    },
+    {
+        "id": "patient-003",
+        "name": "Sara Ahmad",
+        "gender": "female",
+        "birthDate": "1998-03-15",
+        "conditions": ["Asthma", "Allergic rhinitis"],
+        "allergies": ["Penicillin", "Cashew nuts"],
+        "medications": ["Albuterol", "Budesonide", "Cetirizine"]
+    },
+    {
+        "id": "patient-004",
+        "name": "Mohammad Ali",
+        "gender": "male",
+        "birthDate": "1958-11-10",
+        "conditions": ["Atrial fibrillation", "Heart failure", "Hypertension"],
+        "allergies": ["Penicillin"],
+        "medications": ["Warfarin", "Bisoprolol", "Furosemide", "Ramipril"]
+    },
+    {
+        "id": "patient-005",
+        "name": "Noor Hassan",
+        "gender": "female",
+        "birthDate": "1975-06-25",
+        "conditions": ["Arthritis", "Stomach ulcer", "Chronic pain"],
+        "allergies": [],
+        "medications": ["Acetaminophen", "Omeprazole", "Duloxetine"]
+    },
+    {
+        "id": "patient-006",
+        "name": "Youssef Ibrahim",
+        "gender": "male",
+        "birthDate": "1955-09-14",
+        "conditions": ["History of ischemic stroke", "Hypertension", "High cholesterol"],
+        "allergies": ["Ibuprofen"],
+        "medications": ["Clopidogrel", "Atorvastatin", "Amlodipine", "Losartan"]
+    },
+    {
+        "id": "patient-007",
+        "name": "Layla Mahmoud",
+        "gender": "female",
+        "birthDate": "1988-02-17",
+        "conditions": ["Epilepsy", "Depression", "Hypothyroidism"],
+        "allergies": ["Amoxicillin"],
+        "medications": ["Levetiracetam", "Sertraline", "Levothyroxine"]
+    },
+    {
+        "id": "patient-008",
+        "name": "Khaled Nasser",
+        "gender": "male",
+        "birthDate": "1960-07-21",
+        "conditions": ["COPD", "Hypertension", "Type 2 diabetes"],
+        "allergies": [],
+        "medications": ["Tiotropium", "Albuterol", "Amlodipine", "Metformin"]
+    },
+    {
+        "id": "patient-009",
+        "name": "Mariam Adel",
+        "gender": "female",
+        "birthDate": "1967-05-09",
+        "conditions": ["Rheumatoid arthritis", "Osteoporosis"],
+        "allergies": ["Penicillin"],
+        "medications": ["Methotrexate", "Folic acid", "Alendronate", "Vitamin D"]
+    },
+    {
+        "id": "patient-010",
+        "name": "Ibrahim Sami",
+        "gender": "male",
+        "birthDate": "1952-12-04",
+        "conditions": ["Parkinson's disease", "Depression", "Constipation"],
+        "allergies": [],
+        "medications": ["Carbidopa/Levodopa", "Sertraline", "Polyethylene glycol"]
+    },
+    {
+        "id": "patient-011",
+        "name": "Rania Jamal",
+        "gender": "female",
+        "birthDate": "1993-08-16",
+        "conditions": ["Migraine", "Anxiety", "Hypothyroidism"],
+        "allergies": ["Aspirin"],
+        "medications": ["Topiramate", "Escitalopram", "Levothyroxine"]
+    },
+    {
+        "id": "patient-012",
+        "name": "Hassan Yousef",
+        "gender": "male",
+        "birthDate": "1964-03-23",
+        "conditions": ["Coronary artery disease", "Type 2 diabetes", "Hypertension"],
+        "allergies": ["Penicillin"],
+        "medications": ["Aspirin", "Atorvastatin", "Metformin", "Empagliflozin", "Bisoprolol", "Ramipril"]
+    },
+    {
+        "id": "patient-013",
+        "name": "Huda Khalil",
+        "gender": "female",
+        "birthDate": "1957-10-12",
+        "conditions": ["Heart failure", "Chronic kidney disease", "Hypertension"],
+        "allergies": ["Ibuprofen"],
+        "medications": ["Furosemide", "Carvedilol", "Losartan", "Dapagliflozin"]
+    },
+    {
+        "id": "patient-014",
+        "name": "Ali Mansour",
+        "gender": "male",
+        "birthDate": "1972-01-19",
+        "conditions": ["Gout", "Hypertension", "High cholesterol"],
+        "allergies": ["Sulfonamide antibiotics"],
+        "medications": ["Allopurinol", "Losartan", "Atorvastatin"]
+    },
+    {
+        "id": "patient-015",
+        "name": "Dalia Amin",
+        "gender": "female",
+        "birthDate": "1980-11-27",
+        "conditions": ["Type 2 diabetes", "Diabetic neuropathy", "Depression"],
+        "allergies": ["Penicillin", "Ibuprofen"],
+        "medications": ["Metformin", "Insulin glargine", "Pregabalin", "Duloxetine"]
+    }
+]

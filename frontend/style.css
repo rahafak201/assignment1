@@ -1,0 +1,175 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f5f9;
+    color: #263747;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 30px;
+}
+
+h1 {
+    color: #145374;
+    font-size: 42px;
+    margin-bottom: 5px;
+}
+
+#subtitle {
+    color: #64748b;
+    font-size: 17px;
+}
+
+h2 {
+    color: #145374;
+    font-size: 22px;
+    margin-top: 30px;
+}
+
+h3 {
+    color: #145374;
+    border-bottom: 1px solid #dbe4ec;
+    padding-bottom: 10px;
+    margin-top: 25px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #cbd5e1;
+    margin: 25px 0;
+}
+
+select,
+input {
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 15px;
+    color: #263747;
+}
+
+select {
+    width: 100%;
+    margin: 10px 0;
+}
+
+#drugSearch {
+    width: 75%;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #145374;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 13px 22px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0d3b54;
+}
+
+#searchBtn {
+    width: 100%;
+    margin-top: 10px;
+    background-color: #087f8c;
+}
+
+#patientInfo,
+#drugInfo,
+#apiStatus {
+    background-color: white;
+    border: 1px solid #dbe4ec;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+#patientInfo:empty,
+#drugInfo:empty,
+#apiStatus:empty {
+    display: none;
+}
+
+p {
+    line-height: 1.6;
+}
+
+details {
+    background-color: #f8fafc;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+summary {
+    cursor: pointer;
+    color: #145374;
+    font-weight: bold;
+}
+
+.warning {
+    background-color: #fff1f2;
+    color: #b91c1c;
+    border-inline-start: 4px solid #dc2626;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.success {
+    color: #15803d;
+}
+
+.failed {
+    color: #b91c1c;
+}
+
+.skipped {
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+        margin: 10px;
+    }
+
+    #drugSearch {
+        width: 100%;
+    }
+
+    #drugSearchBtn {
+        width: 100%;
+    }
+}
+#patientInfo ul {
+    padding-left: 25px;
+}
+
+#patientInfo li {
+    padding: 6px 0;
+    line-height: 1.5;
+}
+
+.allergy-item {
+    color: #b91c1c;
+    font-weight: bold;
+}
+.disclaimer {
+    background-color: #fff7e6;
+    color: #854d0e;
+    border-left: 4px solid #eab308;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}

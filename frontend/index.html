@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedAssist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <h1>MedAssist</h1>
+
+    <p id="subtitle">Patient Medication Information System</p>
+    <p class="disclaimer">
+    Educational prototype using synthetic patient data.
+    Not intended for clinical decision-making.
+</p>
+
+    <hr>
+
+    <h2 id="patientTitle">1. Select Patient</h2>
+
+    <select id="patients">
+        <option value="">Select a patient</option>
+    </select>
+
+    <div id="patientInfo"></div>
+
+    <h2 id="medicationTitle">2. Search for a Drug</h2>
+
+    <input type="text" id="drugSearch" placeholder="Enter drug name">
+
+    <button id="drugSearchBtn">Search</button>
+
+    <select id="medications">
+        <option value="">Select a medication</option>
+    </select>
+
+
+    <h2 id="productTitle">3. Select Drug Product</h2>
+
+    <input type="text" id="productFilter" placeholder="Filter by company or product name">
+
+    <select id="products">
+        <option value="">Select a product</option>
+    </select>
+
+    <button id="searchBtn">Get Drug Information</button>
+
+    <hr>
+
+
+    <h2 id="drugTitle">Drug Information</h2>
+
+    <div id="drugInfo"></div>
+
+    <h2 id="statusTitle">API Execution Status</h2>
+
+    <div id="apiStatus"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

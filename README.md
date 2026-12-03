@@ -2,7 +2,7 @@
 
 ## Student
 
-- Name: [Rahaf Abu Khalaf] – ID: [1230809]
+- Name: Rahaf Abu Khalaf – ID: 1230809
 
 ## Project Description
 
